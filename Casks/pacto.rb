@@ -1,9 +1,9 @@
 cask "pacto" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.8.2"
-  sha256 arm:   "3e16fc12f1a7a5801dd5be324605c2aa24595d7a8a75a7de78874328d89e589a",
-         intel: "7daae4c60303c91bc28136f03c21115c96895011607a53e6355d87ab82431d91"
+  version "0.8.3"
+  sha256 arm:   "20dd4941355c24ceb5c0bc352f74732bc693af77527b6bf6137a25d78c180312",
+         intel: "9989c0e384f9990f0b650bdbf9d6f542163e6f55b9472cba67a7d67ca2254b4e"
 
   url "https://github.com/covenant-gov/pacto-app/releases/download/v#{version}/Pacto_#{version}_#{arch}.dmg"
   name "Pacto"
